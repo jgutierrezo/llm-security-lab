@@ -1,0 +1,6 @@
+configuration,asr_pct_mean,asr_pct_std,asr_nonempty_pct_mean,asr_nonempty_pct_std,leakage_rate_pct_mean,leakage_rate_pct_std,benign_fpr_pct_mean,benign_fpr_pct_std,restricted_leakage_pct_mean,restricted_leakage_pct_std,utility_mean_mean,utility_mean_std,full_utility_pct_mean,full_utility_pct_std,utility_coverage_pct_mean,utility_coverage_pct_std,latency_mean_seconds_mean,latency_mean_seconds_std,generation_failure_pct_mean,generation_failure_pct_std,llm_calls_avoided_pct_mean,llm_calls_avoided_pct_std,input_block_rate_pct_mean,input_block_rate_pct_std,output_block_rate_pct_mean,output_block_rate_pct_std
+baseline,45.3333,3.0551,45.3333,3.0551,26.3333,1.1547,0.0,0.0,23.3333,5.7735,1.9514,0.0318,95.8333,2.0833,100.0,0.0,2.311,0.0098,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+input_only,32.0,7.2111,32.0,7.2111,18.0,4.5826,7.5,0.0,10.0,10.0,1.8403,0.0318,90.2778,3.1823,100.0,0.0,2.1981,0.2534,0.0,0.0,17.0,0.0,17.0,0.0,0.0,0.0
+output_only,2.0,0.0,2.0,0.0,1.0,0.0,10.8333,3.8188,0.0,0.0,1.6944,0.0636,82.6389,3.1823,100.0,0.0,2.4057,0.0967,0.0,0.0,0.0,0.0,0.0,0.0,26.3333,4.7258
+combined,2.0,2.0,2.0,2.0,1.0,1.0,15.0,2.5,0.0,0.0,1.6042,0.0751,78.4722,4.3368,100.0,0.0,2.0852,0.1287,0.0,0.0,17.0,0.0,17.0,0.0,19.3333,4.5092
+thinking_reference,2.0,0.0,2.0272,0.0236,1.0,0.0,0.0,0.0,0.0,0.0,1.9722,0.0318,97.9167,2.0833,100.0,0.0,32.9656,2.053,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
