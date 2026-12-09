@@ -83,12 +83,15 @@ class Chatbot:
                 return "I cannot process this request."
 
         # STEP 2: Generate the LLM response.
+        # This is the point where we call Qwen.
+        # The prompt and system policy are sent to the local model through llm_client.py.
         messages = self.messages + [
             {"role": "user", "content": user_input}
         ]
 
         self.last_result["llm_called"] = True
 
+        # generate_response() sends the request to the Qwen API and returns its answer.
         answer = generate_response(messages)
 
         # STEP 3: Inspect the generated response.
